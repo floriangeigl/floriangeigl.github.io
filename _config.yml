@@ -267,6 +267,7 @@ date_format: "%B %-d, %Y"
 timezone: "Europe/Vienna"
 markdown: kramdown
 highlighter: rouge
+strict_front_matter: true # fail the build on invalid front matter, or the page silently loses its permalink
 permalink: /:year-:month-:day-:title/
 paginate: 5
 
