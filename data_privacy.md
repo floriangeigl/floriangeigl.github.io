@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Data Privacy Policy
-subtitle: Effective Date: 2nd Aug 2025
+subtitle: "Effective Date: 2nd Aug 2025"
 permalink: /data_privacy/
 share-title: Website Data Privacy Policy | geigl.online
 share-description: Data privacy policy for geigl.online.
