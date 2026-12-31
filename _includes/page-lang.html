@@ -1,0 +1,11 @@
+{%- comment -%}
+  Sets page_lang, and page_lang_base for the translated app pages.
+  Those come from the Meditate repo and carry their language only in the URL: /meditate_app-de/ is German, /meditate_app/ English.
+{%- endcomment -%}
+{%- assign page_lang = page.language | default: site.language | default: 'en' -%}
+{%- assign page_lang_base = '' -%}
+{%- if page.url contains '/meditate_app' -%}
+  {%- assign lang_parts = page.url | remove: '/' | split: '-' -%}
+  {%- assign page_lang_base = lang_parts[0] -%}
+  {%- if lang_parts[1] -%}{%- assign page_lang = lang_parts[1] -%}{%- endif -%}
+{%- endif -%}

@@ -165,6 +165,18 @@
   <link rel="canonical" href="{{ canonical_url }}">
   {% endif %}
 
+  {% if page_lang_base != '' %}
+  {%- for p in site.pages -%}
+    {%- assign alt_parts = p.url | remove: '/' | split: '-' -%}
+    {%- if alt_parts[0] == page_lang_base %}
+  <link rel="alternate" hreflang="{{ alt_parts[1] | default: 'en' }}" href="{{ p.url | absolute_url }}">
+      {%- unless alt_parts[1] %}
+  <link rel="alternate" hreflang="x-default" href="{{ p.url | absolute_url }}">
+      {%- endunless -%}
+    {%- endif -%}
+  {%- endfor %}
+  {% endif %}
+
   {% if page.schema_type == 'Person' %}
   {%- assign person_img = page.share-img | default: site.avatar -%}
   <script type="application/ld+json">

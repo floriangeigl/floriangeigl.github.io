@@ -38,6 +38,15 @@ jobs:
         env:
           JEKYLL_ENV: production
         run: bundle exec appraisal jekyll build --future --config _config_ci.yml,_config.yml
+      # The Meditate repo delivers these banners as large PNGs. The PNGs stay available for existing links.
+      - name: Serve the app banners as WebP
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y --no-install-recommends webp
+          for f in _site/meditate_app/images/hero_meditate*.png; do
+            cwebp -quiet -q 85 "$f" -o "${f%.png}.webp"
+          done
+          find _site -name '*.html' -exec sed -i -E 's#(/meditate_app/images/hero_meditate[a-z-]*)\.png#\1.webp#g' {} +
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
 

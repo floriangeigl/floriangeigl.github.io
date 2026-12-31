@@ -152,6 +152,11 @@ Every content page has an explicit `permalink:` in its front matter ending with 
 - The profile image used for SEO (`og:image`, `twitter:image`, and the JSON-LD `primaryImageOfPage` / `Person.image`) is the homepage's `share-img` (a full-resolution copy, ≥1200 px wide for large image previews), falling back to `site.avatar`. The navbar `avatar` in `_config.yml` uses the same file, so the portrait has a single URL. When changing the profile picture, replace the file but keep its name (`assets/img/profile-picture-florian-geigl.webp`): search engines tie the image to its URL, and GitHub Pages cannot redirect images. Returning visitors may see the old photo until their cache expires.
 - All pages have `share-title` and `share-description` front-matter for explicit control over `<title>`, `og:title`, and `meta description`.
 
+### Languages
+
+- `_includes/page-lang.html` reads the language of the `/meditate_app*` pages from the URL suffix (`-de`, `-fr`, …; none = English) and sets `<html lang>`; `_includes/head.html` adds the matching `hreflang` links. Other pages use `language:` front matter, default `en`.
+- The app banners arrive as PNG from the Meditate repo; `ci.yml` converts them to WebP in the built site and rewrites the references.
+
 ### Robots Meta
 
 - `<meta name="robots" content="index, follow, max-image-preview:large">` is set globally in `_includes/head.html` to allow large image previews in search results.

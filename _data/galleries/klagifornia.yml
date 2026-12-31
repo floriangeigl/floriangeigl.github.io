@@ -29,7 +29,7 @@
   thumb_width: 450
   thumb_height: 600
   date: '2026-07-04T10:06:31'
-  caption: ''
+  caption: Cherry blossoms in Klagenfurt
 - file: IMG_7135.webp
   thumb: thumbs/IMG_7135.webp
   width: 3464
@@ -37,7 +37,7 @@
   thumb_width: 450
   thumb_height: 600
   date: '2026-07-04T10:06:31'
-  caption: ''
+  caption: Along the Glanfurt canal, Klagenfurt
 - file: IMG_7131.webp
   thumb: thumbs/IMG_7131.webp
   width: 3024
@@ -45,7 +45,7 @@
   thumb_width: 450
   thumb_height: 600
   date: '2026-07-04T10:06:31'
-  caption: ''
+  caption: Cycling to the Wörthersee, Klagenfurt
 - file: IMG_7133.webp
   thumb: thumbs/IMG_7133.webp
   width: 4032
@@ -53,7 +53,7 @@
   thumb_width: 600
   thumb_height: 450
   date: '2026-07-04T08:44:45'
-  caption: ''
+  caption: Feet in the Wörthersee, Klagenfurt
 - file: IMG_6148.webp
   thumb: thumbs/IMG_6148.webp
   width: 840
@@ -61,7 +61,7 @@
   thumb_width: 600
   thumb_height: 338
   date: '2026-01-01T11:48:49'
-  caption: ''
+  caption: Wörthersee with Maria Loretto, Klagenfurt
 - file: lake_mountains.webp
   thumb: thumbs/lake_mountains.webp
   width: 840
@@ -69,7 +69,7 @@
   thumb_width: 600
   thumb_height: 338
   date: '2026-01-01T11:48:49'
-  caption: ''
+  caption: Winter view over the Wörthersee and Pyramidenkogel
 - file: paddle_duck.webp
   thumb: thumbs/paddle_duck.webp
   width: 840
@@ -93,7 +93,7 @@
   thumb_width: 600
   thumb_height: 338
   date: '2026-01-01T11:48:49'
-  caption: ''
+  caption: Wörthersee with Pyramidenkogel
 - file: IMG_5944.webp
   thumb: thumbs/IMG_5944.webp
   width: 840
@@ -109,4 +109,4 @@
   thumb_width: 600
   thumb_height: 450
   date: '2026-07-04T08:44:45'
-  caption: ''
+  caption: Stift Viktring reflected in the water
