@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://geigl.online/sitemap.xml
+Sitemap: https://geigl.online/sitemap-images.xml

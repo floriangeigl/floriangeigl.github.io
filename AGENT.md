@@ -80,7 +80,7 @@ All site-wide settings live in `_config.yml`:
 ### New Blog Post
 
 1. Create a file in `_posts/` named `YYYY-MM-DD-title.md`.
-2. Include YAML front matter (see `_posts/2025-03-03-post.md.example` for a template):
+2. Include YAML front matter (see `docs/post-template.md` for a template):
    ```yaml
    ---
    layout: post
@@ -138,6 +138,7 @@ This ensures:
 - Generated automatically by the `jekyll-sitemap` plugin.
 - Served at `https://geigl.online/sitemap.xml`.
 - Referenced from `robots.txt` at the repo root.
+- `sitemap-images.xml` is a small image sitemap for the homepage portrait (takes `share-img` from `index.html`); also referenced from `robots.txt`.
 - All sitemap entries use canonical trailing-slash URLs.
 
 ### Permalinks
@@ -148,7 +149,7 @@ Every content page has an explicit `permalink:` in its front matter ending with 
 
 - `_includes/head.html` emits `<link rel="canonical">` and `<meta property="og:url">` on every page, computed from `site.url` + `page.url`. This always resolves to `https://geigl.online/…`.
 - The homepage includes a `ProfilePage` + `Person` JSON-LD block (driven by `schema_*` front-matter fields in `index.html`), which helps Google associate the site with the person entity and the correct profile image.
-- The profile image used for SEO (`og:image`, `twitter:image`, and the JSON-LD `primaryImageOfPage` / `Person.image`) is the homepage's `share-img` (a full-resolution copy, ≥1200 px wide for large image previews), falling back to `site.avatar`. The navbar `avatar` is a smaller copy of the same photo to keep page weight down. When changing the profile picture, update both files and give them new filenames so browsers and Google don't keep serving the cached old image.
+- The profile image used for SEO (`og:image`, `twitter:image`, and the JSON-LD `primaryImageOfPage` / `Person.image`) is the homepage's `share-img` (a full-resolution copy, ≥1200 px wide for large image previews), falling back to `site.avatar`. The navbar `avatar` is a smaller copy of the same photo to keep page weight down. When changing the profile picture, replace both files but keep the `share-img` filename (`profile-picture-florian-geigl.webp`): search engines tie the image to its URL, and GitHub Pages cannot redirect images. The navbar copy may get a new filename to bust browser caches.
 - All pages have `share-title` and `share-description` front-matter for explicit control over `<title>`, `og:title`, and `meta description`.
 
 ### Robots Meta
