@@ -51,7 +51,11 @@
 
   <meta name="description" content="{{ description }}">
 
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="robots" content="{% if page.noindex %}noindex, follow{% else %}index, follow, max-image-preview:large{% endif %}">
+
+  {% if page.url == "/" or page.url == "/index.html" %}
+  <meta name="msvalidate.01" content="71C9555A2D86170C3CBEA54EAAE19FD7">
+  {% endif %}
 
   {% if site.mobile-theme-col %}
   <meta name="theme-color" content="{{ site.mobile-theme-col }}">
