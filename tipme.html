@@ -27,7 +27,7 @@ ext-css:
     <a href="https://www.buymeacoffee.com/floriangeix" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" style="height: 60px !important;width: 217px !important;" ></a>
     <br />
     <br />
-    <img style="width: 25%" src="{{ 'bmc_qr.png' | relative_url }}" alt="Not found" />
+    <img style="width: 25%" src="{{ 'bmc_qr.png' | relative_url }}" alt="Buy Me a Coffee QR code" />
 </div>
 
 <style>
@@ -91,6 +91,21 @@ ext-css:
     .meditate-letter .meditate-signoff {
         margin: 1rem 0 0;
         text-align: right;
+    }
+
+    .meditate-author {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.6rem;
+        margin-top: 0.75rem;
+        font-size: 0.85rem;
+    }
+
+    .meditate-author img {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
     }
 
     .meditate-ps {
@@ -284,6 +299,10 @@ ext-css:
             </div>
 
             <p class="meditate-dev">${letter.dev_note}</p>
+            <a class="meditate-author" href="{{ '/' | relative_url }}">
+                <img src="{{ site.avatar | relative_url }}" alt="Portrait of Florian Geigl, Klagenfurt" width="48" height="48" />
+                <span>Florian, Klagenfurt</span>
+            </a>
 
             <div class="meditate-divider"></div>
 
